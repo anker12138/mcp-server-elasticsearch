@@ -1,0 +1,42 @@
+{
+  "id": "52CLLLeVlagsPuqn1mYWVw_012_000.png",
+  "vector": [
+    0.030082132667303085,
+    0.0521758608520031,
+    0.016023969277739525,
+    0.03382718190550804,
+    -0.008478881791234016,
+    -0.002378881676122546,
+    0.011295809410512447
+    .......省略原始向量的其余部分........
+  ],
+  "text": "A Japanese urban street scene features a modern glass-fronted building displaying prominent \"LAFORET SELECT\" and \"salu\" signage, characterized by dense overhead utility wires, vertical signs with Japanese text, and pedestrians walking along a white-railed sidewalk.",
+  "source_path": "/nfsdat/home/akzhaoslm/Tokyo247_1/database_gsv_vga/unzip/03828/382809.843_3946345.789/52CLLLeVlagsPuqn1mYWVw_012_000.png",
+  "address": "1 Chome-16-12 Jingumae, Shibuya City, Tokyo 150-0001, Japan",
+  "metadata": {
+    "latitude": 35.654008,
+    "longitude": 139.705398,
+    "utm_easting": 382809.84,
+    "utm_northing": 3946345.79,
+    "time_of_shooting": "2026-03-25T01:08:02.317993+00:00",
+    "clip_model": "openai/clip-vit-large-patch14",
+    "caption_model": "qwen3.5-plus",
+    "time-of-process": "2026-03-25T01:08:02.317993+00:00"
+  },
+  "additional-information": {
+    "weather": "clear",
+    "time_of_day": "day",
+    "season": "spring",
+    "traffic_density": "moderate",
+    "pedestrian_density": "high",
+    "building_types": [
+      "commercial"
+    ],
+    "street_features": [
+      "sidewalks",
+      "utility poles",
+      "overhead wires"
+    ]
+  }
+}
+

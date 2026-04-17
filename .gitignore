@@ -17,3 +17,12 @@ target/
 .vscode/
 
 .env
+
+
+Tokyo247.jsonl
+# records_template.jsonl
+# docs/elasticsearch-mcp-deploy-zh.md
+# docs/elasticsearch-street.md
+# docs/NAS配置方案.md
+# docs/NAS使用说明.md
+# docs/import_work_summary.md
