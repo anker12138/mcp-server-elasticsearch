@@ -43,7 +43,35 @@
 ## 常用访问示例
 
 ```bash
-curl -u elastic:123456 http://localhost:3128
+# 集群健康状态
+curl -u citybrain-street:123456 http://localhost:3128/_cluster/health?pretty
+
+# 查看所有索引（文档数、存储大小等）
+curl -u citybrain-street:123456 http://localhost:3128/_cat/indices?v
+
+# 查看索引 street 的 mapping
+curl -u citybrain-street:123456 http://localhost:3128/street/_mapping?pretty
+
+# 查看索引 street 的文档总数
+curl -u citybrain-street:123456 http://localhost:3128/street/_count?pretty
+
+# 查看索引 street 的前 3 条文档（不返回向量字段）
+curl -u citybrain-street:123456 \
+  "http://localhost:3128/street/_search?pretty" \
+  -H 'Content-Type: application/json' \
+  -d '{"size":3,"_source":{"excludes":["vector-ImAge4VPR","vector-Qwen3-VL-Embedding-2B_urban_governance"]}}'
+
+# 按 id 精确查询单条文档（不返回向量字段）
+curl -u citybrain-street:123456 \
+  "http://localhost:3128/street/_search?pretty" \
+  -H 'Content-Type: application/json' \
+  -d '{"query":{"term":{"id":"<填入文档id>"}},"_source":{"excludes":["vector-ImAge4VPR","vector-Qwen3-VL-Embedding-2B_urban_governance"]}}'
+
+# 刷新索引（让刚写入的数据立即可搜索）
+curl -u citybrain-street:123456 -X POST http://localhost:3128/street/_refresh
+
+# 删除索引 street（不可恢复，谨慎操作）
+curl -u citybrain-street:123456 -X DELETE http://localhost:3128/street
 ```
 
 ## 容器管理命令
